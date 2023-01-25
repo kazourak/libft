@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nskiba <nskiba@student.42angouleme.fr>     +#+  +:+       +#+        */
+/*   By: nskiba <nskiba@student.42anougleme.fr>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/09/26 11:18:23 by nskiba            #+#    #+#             */
-/*   Updated: 2022/11/12 22:58:40 by nskiba           ###   ########.fr       */
+/*   Updated: 2022/12/11 20:23:37 by nskiba           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -84,5 +84,11 @@ int		ft_printbase(unsigned int n, int maj);
 int		ft_ptrlen(unsigned long long n);
 void	ft_putchar(char c);
 void	ft_putnbr(int n);
+int		ft_wspace(char c);
+char	*ft_stringf(const char *str, ...);
+long	ft_atol(const char *nptr);
+int		add_char(char **src, char c, int index);
+int		get_len_args(va_list args, char c);
+int		get_len(const char *str);
 
 #endif /* LIBFT_H */

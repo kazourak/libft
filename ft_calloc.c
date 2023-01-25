@@ -14,21 +14,15 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	char	*tmp;
-	size_t	i;
+	void	*ptr;
 
-	i = 0;
-	if (size == 0 || nmemb == 0)
-		return (malloc(1));
-	if (nmemb * size / nmemb != size || size > INT_MAX || nmemb > INT_MAX)
-		return (NULL);
-	tmp = malloc(nmemb * size);
-	if (!tmp)
-		return (NULL);
-	while (i < nmemb * size)
+	if (nmemb == 0 || size == 0)
 	{
-		tmp[i] = '\0';
-		i++;
+		nmemb = 1;
+		size = 1;
 	}
-	return ((void *)tmp);
+	ptr = malloc(nmemb * size);
+	if (ptr)
+		ft_bzero(ptr, nmemb * size);
+	return (ptr);
 }
